@@ -43,7 +43,7 @@ spotify-clone/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/spotify-clone.git
+git clone https://github.com/Arthur071/Spotify-Clone
 cd spotify-clone
 ```
 
@@ -57,7 +57,8 @@ cd spotify-clone
 
 ## 📸 Screenshots
 
-![alt text](image.png)
+<img width="1919" height="977" alt="Screenshot 2025-09-19 183338" src="https://github.com/user-attachments/assets/2d1699d9-4ddc-4731-8cce-b012e6e20ef1" />
+
 
 ---
 
